@@ -1,0 +1,52 @@
+.text-caption-first-photo {
+    top: 45%;
+    transform: translateY(-80%);
+    width: 80%;
+}
+
+.text-caption-second-photo {
+    top: 37%;
+    left: 90%;
+    transform: translateY(-50%);
+    width: 80%;
+}
+
+.text-caption-third-photo {
+    top: 35%;
+    transform: translateY(-60%);
+    width: 80%;
+    left: 100%;
+}
+
+.text-caption-fourth-photo {
+    top: 50%;
+    transform: translateY(-60%);
+    width: 80%;
+}
+
+.hero-caption {
+    left: auto;
+    bottom: auto;
+    right: 6%;
+    text-align: left;
+    color: #fff;
+    text-shadow: 0 6px 18px rgba(0, 0, 0, 0.35), 0 2px 6px rgba(0, 0, 0, 0.25);
+}
+
+.hero-caption h1 {
+    letter-spacing: 0.2px;
+    font-size: clamp(2.2rem, 6vw, 4.3rem);
+}
+
+.hero-caption p {
+    opacity: .9;
+    font-size: 1.3rem;
+}
+
+
+@media (max-width: 1200px) {
+    .hero-caption {
+        right: 5%;
+        width: min(42%, 520px);
+    }
+}

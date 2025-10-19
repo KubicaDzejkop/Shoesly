@@ -1,0 +1,24 @@
+.product-thumb {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    background: #fff;
+    padding: 14px;
+    overflow: hidden;
+    display: grid;
+    place-items: center;
+    border-radius: .5rem;
+}
+
+.product-thumb img {
+    width: 100%;
+    object-position: center;
+    display: block;
+    height: 100%;
+    object-fit: contain;
+    object-position: center
+}
+
+.product-card:hover {
+    transform: scale(1.1);
+    transition: 0.4s;
+}
